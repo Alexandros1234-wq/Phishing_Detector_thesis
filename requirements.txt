@@ -1,0 +1,8 @@
+scapy
+scikit-learn
+pandas
+numpy
+tldextract
+requests
+joblib
+matplotlib
